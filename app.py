@@ -1,5 +1,12 @@
 import streamlit as st
 
+st.set_page_config(
+    page_title="FinRisk Pro",
+    page_icon="🏦",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
 # ── Grupo A: Crédito y Riesgo Bancario ───────────────────────────────────────
 pg_scoring   = st.Page("pages/01_Scoring_Credito.py",       title="Scoring de Crédito",          icon="📊", url_path="scoring")
 pg_default   = st.Page("pages/02_Default_Prediction.py",    title="Predicción de Default",        icon="⚠️",  url_path="default")

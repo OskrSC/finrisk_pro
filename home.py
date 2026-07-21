@@ -1,12 +1,5 @@
 import streamlit as st
 
-st.set_page_config(
-    page_title="FinRisk Pro",
-    page_icon="🏦",
-    layout="wide",
-    initial_sidebar_state="expanded",
-)
-
 from utils.helpers_shared import GLOBAL_CSS, GROUP_COLORS, hex_to_rgba
 st.markdown(GLOBAL_CSS, unsafe_allow_html=True)
 
